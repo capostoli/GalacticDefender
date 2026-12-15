@@ -2,7 +2,11 @@
 
 Space tower defense for Android: defend Aegis Station across 10 sectors against 15 ship types and 3 capital-ship bosses.
 
-## Play it now (no install)
+## Play it now
+
+**In your browser:** https://capostoli.github.io/GalacticDefender/ (on a phone, use "Add to Home screen" to install it as an offline app).
+
+### Run it locally
 
 ```powershell
 node tools/serve.js

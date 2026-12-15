@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <!-- outer habitat ring -->
+    <path android:strokeColor="#9FE9FF" android:strokeWidth="5" android:fillColor="#00000000" android:pathData="M54,30a24,24 0 1,0 0.01,0z"/>
+    <!-- spokes -->
+    <path android:fillColor="#5A6E92" android:pathData="M51,32h6v44h-6zM32,51h44v6h-44z"/>
+    <!-- core -->
+    <path android:fillColor="#C8D4E6" android:pathData="M54,43a11,11 0 1,0 0.01,0z"/>
+    <path android:fillColor="#4FE3FF" android:pathData="M54,48a6,6 0 1,0 0.01,0z"/>
+    <!-- defending interceptor -->
+    <path android:fillColor="#FFFFFF" android:pathData="M78,30l-12,4l3,2l-3,2z"/>
+    <path android:fillColor="#FF4F6A" android:pathData="M30,78l7,-3l-2,-2z"/>
+</vector>

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#03060f">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>Galactic Defender</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/icons/icon-192.png">
+<link rel="apple-touch-icon" href="assets/icons/icon-192.png">
+</head>
+<body>
+<canvas id="game"></canvas>
+<canvas id="menubg"></canvas>
+<div id="ui">
+
+  <!-- LOADING -->
+  <section id="scr-loading" class="screen show">
+    <div class="load-wrap">
+      <div class="logo small"><span>GALACTIC</span><b>DEFENDER</b></div>
+      <div class="loadbar"><i id="loadfill"></i></div>
+      <div class="hint" id="loadtxt">Charging reactors…</div>
+    </div>
+  </section>
+
+  <!-- TITLE -->
+  <section id="scr-title" class="screen">
+    <div class="keyart" id="keyart"></div>
+    <div class="title-wrap">
+      <div class="logo"><span>GALACTIC</span><b>DEFENDER</b><em>Defend Aegis Station</em></div>
+      <div class="menu-btns">
+        <button class="btn gold" id="bResume" style="display:none"></button>
+        <button class="btn primary big" data-go="map"><span class="ic-slot" data-icon="play"></span>Campaign</button>
+        <div class="row">
+          <button class="btn" data-go="tech"><span class="ic-slot" data-icon="tech"></span>Research</button>
+          <button class="btn" data-go="data"><span class="ic-slot" data-icon="databank"></span>Databank</button>
+          <button class="btn gold" id="bDaily"><span class="ic-slot" data-icon="target"></span>Daily Ops</button>
+          <button class="btn icon-only" data-go="settings" aria-label="Settings"><span class="ic-slot" data-icon="settings"></span></button>
+        </div>
+      </div>
+      <div class="title-stars" id="titleStars"></div>
+    </div>
+    <div class="version">v1.0 · offline · no ads</div>
+  </section>
+
+  <!-- SECTOR MAP -->
+  <section id="scr-map" class="screen">
+    <header class="topbar">
+      <button class="btn icon-only" data-go="title" aria-label="Back"><span class="ic-slot" data-icon="back"></span></button>
+      <h2>Sector Map</h2>
+      <div class="pill" id="mapStars"></div>
+      <button class="btn" data-go="tech"><span class="ic-slot" data-icon="tech"></span>Research <i class="badge" id="techBadge"></i></button>
+    </header>
+    <div id="galaxy"><svg id="galaxyLinks"></svg></div>
+    <aside id="sectorPanel" class="panel"></aside>
+  </section>
+
+  <!-- TECH -->
+  <section id="scr-tech" class="screen">
+    <header class="topbar">
+      <button class="btn icon-only" data-back aria-label="Back"><span class="ic-slot" data-icon="back"></span></button>
+      <h2>Research</h2>
+      <div class="pill" id="techStars"></div>
+      <button class="btn ghost" id="techReset"><span class="ic-slot" data-icon="retry"></span>Reset</button>
+    </header>
+    <div id="techGrid"></div>
+  </section>
+
+  <!-- DATABANK -->
+  <section id="scr-data" class="screen">
+    <header class="topbar">
+      <button class="btn icon-only" data-back aria-label="Back"><span class="ic-slot" data-icon="back"></span></button>
+      <h2>Databank</h2>
+      <div class="tabs"><button class="tab on" data-tab="towers">Towers</button><button class="tab" data-tab="enemies">Threats</button><button class="tab" data-tab="medals">Medals</button><button class="tab" data-tab="records">Records</button><button class="tab" data-tab="guide">Field Guide</button></div>
+    </header>
+    <div id="dataBody"></div>
+  </section>
+
+  <!-- IN-GAME HUD -->
+  <section id="hud" class="screen">
+    <div class="hud-tl">
+      <div class="stat hull" id="hHull"><span class="ic-slot" data-icon="hull"></span><b>20</b></div>
+      <div class="stat credits" id="hCred"><span class="ic-slot" data-icon="credits"></span><b>0</b></div>
+      <div class="stat wave" id="hWave"><span class="ic-slot" data-icon="wave"></span><b>0/0</b></div>
+    </div>
+    <div class="hud-tr">
+      <button class="btn round" id="bSpeed" aria-label="Speed"><span class="ic-slot" data-icon="ff1"></span><i>1x</i></button>
+      <button class="btn round" id="bPause" aria-label="Pause"><span class="ic-slot" data-icon="pause"></span></button>
+    </div>
+    <div class="hud-bl" id="abilities">
+      <button class="ability hero" id="abHero" data-ab="hero" aria-label="Vanguard (H)"><img alt=""><i class="lvl">1</i><svg class="xp"><circle r="27" cx="32" cy="32"/></svg></button>
+      <button class="ability" data-ab="overdrive" aria-label="Overdrive (E)"><span class="ic-slot" data-icon="overdrive"></span><div class="cd"></div><i class="t"></i></button>
+      <button class="ability" data-ab="orbital" aria-label="Orbital Strike (Q)"><span class="ic-slot" data-icon="orbital"></span><div class="cd"></div><i class="t"></i></button>
+      <button class="ability" data-ab="stasis" aria-label="Stasis Field (W)"><span class="ic-slot" data-icon="stasis"></span><div class="cd"></div><i class="t"></i></button>
+    </div>
+    <div id="waveCalls"></div>
+    <div id="bossBar"><div class="name"></div><div class="bar"><i class="sh"></i><i class="hp"></i></div></div>
+    <div id="radial"></div>
+    <div id="tinfo" class="panel"></div>
+    <div id="banner"></div>
+    <div id="toast"></div>
+    <div id="aimHint"></div>
+  </section>
+
+  <!-- MODAL -->
+  <div id="modal"><div class="modal-card panel" id="modalCard"></div></div>
+  <div id="rotate"><div><span class="ic-slot" data-icon="retry"></span><p>Rotate your device to landscape</p></div></div>
+</div>
+
+<script src="js/data.js"></script>
+<script src="js/sim.js"></script>
+<script src="js/icons.js"></script>
+<script src="js/assets.js"></script>
+<script src="js/render.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/main.js"></script>
+<script>if (location.protocol.startsWith('http') && 'serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});</script>
+</body>
+</html>

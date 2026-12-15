@@ -1,0 +1,7 @@
+<resources>
+    <style name="GameTheme" parent="android:Theme.Material.NoActionBar.Fullscreen">
+        <item name="android:windowBackground">@drawable/splash</item>
+        <item name="android:statusBarColor">#03060F</item>
+        <item name="android:navigationBarColor">#03060F</item>
+    </style>
+</resources>

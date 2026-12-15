@@ -1,0 +1,26 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'com.galacticdefender.game'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'com.galacticdefender.game'
+        minSdk 26
+        targetSdk 35
+        versionCode 1
+        versionName '1.0'
+    }
+    buildTypes {
+        release { minifyEnabled false; signingConfig signingConfigs.debug }
+    }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+    // The web game in ../www is packaged as app assets under www/
+    sourceSets { main { assets.srcDirs = ['../../www-assets'] } }
+}
+
+// Copy ../www into a staging dir as assets/www before each build
+tasks.register('syncWebAssets', Sync) {
+    from('../../www') { exclude 'assets/sprites/_contact_sheet.png' }
+    into('../../www-assets/www')
+}
+preBuild.dependsOn syncWebAssets

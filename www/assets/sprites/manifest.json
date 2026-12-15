@@ -1,0 +1,330 @@
+{
+  "generator": "tools/blender/render_sprites.py",
+  "sprites": {
+    "base_pulse.png": {
+      "w": 128,
+      "h": 128,
+      "group": "towers"
+    },
+    "turret_pulse_1.png": {
+      "w": 128,
+      "h": 128,
+      "group": "towers"
+    },
+    "turret_pulse_2.png": {
+      "w": 128,
+      "h": 128,
+      "group": "towers"
+    },
+    "turret_pulse_3.png": {
+      "w": 128,
+      "h": 128,
+      "group": "towers"
+    },
+    "turret_pulse_A.png": {
+      "w": 128,
+      "h": 128,
+      "group": "towers"
+    },
+    "turret_pulse_B.png": {
+      "w": 128,
+      "h": 128,
+      "group": "towers"
+    },
+    "base_rail.png": {
+      "w": 128,
+      "h": 128,
+      "group": "towers"
+    },
+    "turret_rail_1.png": {
+      "w": 128,
+      "h": 128,
+      "group": "towers"
+    },
+    "turret_rail_2.png": {
+      "w": 128,
+      "h": 128,
+      "group": "towers"
+    },
+    "turret_rail_3.png": {
+      "w": 128,
+      "h": 128,
+      "group": "towers"
+    },
+    "turret_rail_A.png": {
+      "w": 128,
+      "h": 128,
+      "group": "towers"
+    },
+    "turret_rail_B.png": {
+      "w": 128,
+      "h": 128,
+      "group": "towers"
+    },
+    "base_mortar.png": {
+      "w": 128,
+      "h": 128,
+      "group": "towers"
+    },
+    "turret_mortar_1.png": {
+      "w": 128,
+      "h": 128,
+      "group": "towers"
+    },
+    "turret_mortar_2.png": {
+      "w": 128,
+      "h": 128,
+      "group": "towers"
+    },
+    "turret_mortar_3.png": {
+      "w": 128,
+      "h": 128,
+      "group": "towers"
+    },
+    "turret_mortar_A.png": {
+      "w": 128,
+      "h": 128,
+      "group": "towers"
+    },
+    "turret_mortar_B.png": {
+      "w": 128,
+      "h": 128,
+      "group": "towers"
+    },
+    "base_cryo.png": {
+      "w": 128,
+      "h": 128,
+      "group": "towers"
+    },
+    "turret_cryo_1.png": {
+      "w": 128,
+      "h": 128,
+      "group": "towers"
+    },
+    "turret_cryo_2.png": {
+      "w": 128,
+      "h": 128,
+      "group": "towers"
+    },
+    "turret_cryo_3.png": {
+      "w": 128,
+      "h": 128,
+      "group": "towers"
+    },
+    "turret_cryo_A.png": {
+      "w": 128,
+      "h": 128,
+      "group": "towers"
+    },
+    "turret_cryo_B.png": {
+      "w": 128,
+      "h": 128,
+      "group": "towers"
+    },
+    "base_tesla.png": {
+      "w": 128,
+      "h": 128,
+      "group": "towers"
+    },
+    "turret_tesla_1.png": {
+      "w": 128,
+      "h": 128,
+      "group": "towers"
+    },
+    "turret_tesla_2.png": {
+      "w": 128,
+      "h": 128,
+      "group": "towers"
+    },
+    "turret_tesla_3.png": {
+      "w": 128,
+      "h": 128,
+      "group": "towers"
+    },
+    "turret_tesla_A.png": {
+      "w": 128,
+      "h": 128,
+      "group": "towers"
+    },
+    "turret_tesla_B.png": {
+      "w": 128,
+      "h": 128,
+      "group": "towers"
+    },
+    "base_missile.png": {
+      "w": 128,
+      "h": 128,
+      "group": "towers"
+    },
+    "turret_missile_1.png": {
+      "w": 128,
+      "h": 128,
+      "group": "towers"
+    },
+    "turret_missile_2.png": {
+      "w": 128,
+      "h": 128,
+      "group": "towers"
+    },
+    "turret_missile_3.png": {
+      "w": 128,
+      "h": 128,
+      "group": "towers"
+    },
+    "turret_missile_A.png": {
+      "w": 128,
+      "h": 128,
+      "group": "towers"
+    },
+    "turret_missile_B.png": {
+      "w": 128,
+      "h": 128,
+      "group": "towers"
+    },
+    "skitter.png": {
+      "w": 128,
+      "h": 128,
+      "group": "enemies"
+    },
+    "raider.png": {
+      "w": 128,
+      "h": 128,
+      "group": "enemies"
+    },
+    "mite.png": {
+      "w": 128,
+      "h": 128,
+      "group": "enemies"
+    },
+    "bulwark.png": {
+      "w": 128,
+      "h": 128,
+      "group": "enemies"
+    },
+    "warden.png": {
+      "w": 128,
+      "h": 128,
+      "group": "enemies"
+    },
+    "wraith.png": {
+      "w": 128,
+      "h": 128,
+      "group": "enemies"
+    },
+    "brood.png": {
+      "w": 128,
+      "h": 128,
+      "group": "enemies"
+    },
+    "mender.png": {
+      "w": 128,
+      "h": 128,
+      "group": "enemies"
+    },
+    "carrier.png": {
+      "w": 128,
+      "h": 128,
+      "group": "enemies"
+    },
+    "lancer.png": {
+      "w": 128,
+      "h": 128,
+      "group": "enemies"
+    },
+    "disruptor.png": {
+      "w": 128,
+      "h": 128,
+      "group": "enemies"
+    },
+    "titan.png": {
+      "w": 128,
+      "h": 128,
+      "group": "enemies"
+    },
+    "ravager.png": {
+      "w": 256,
+      "h": 256,
+      "group": "bosses"
+    },
+    "hivemother.png": {
+      "w": 256,
+      "h": 256,
+      "group": "bosses"
+    },
+    "leviathan.png": {
+      "w": 256,
+      "h": 256,
+      "group": "bosses"
+    },
+    "hero.png": {
+      "w": 128,
+      "h": 128,
+      "group": "specials"
+    },
+    "station_core.png": {
+      "w": 384,
+      "h": 384,
+      "group": "specials"
+    },
+    "station_ring.png": {
+      "w": 384,
+      "h": 384,
+      "group": "specials"
+    },
+    "socket.png": {
+      "w": 128,
+      "h": 128,
+      "group": "specials"
+    },
+    "planet_lava.png": {
+      "w": 512,
+      "h": 512,
+      "group": "env"
+    },
+    "planet_ice.png": {
+      "w": 512,
+      "h": 512,
+      "group": "env"
+    },
+    "planet_gas.png": {
+      "w": 512,
+      "h": 512,
+      "group": "env"
+    },
+    "planet_rock.png": {
+      "w": 512,
+      "h": 512,
+      "group": "env"
+    },
+    "planet_ocean.png": {
+      "w": 512,
+      "h": 512,
+      "group": "env"
+    },
+    "asteroid_1.png": {
+      "w": 128,
+      "h": 128,
+      "group": "env"
+    },
+    "asteroid_2.png": {
+      "w": 128,
+      "h": 128,
+      "group": "env"
+    },
+    "asteroid_3.png": {
+      "w": 128,
+      "h": 128,
+      "group": "env"
+    },
+    "asteroid_4.png": {
+      "w": 128,
+      "h": 128,
+      "group": "env"
+    },
+    "keyart.png": {
+      "w": 1280,
+      "h": 720,
+      "group": "keyart"
+    }
+  }
+}

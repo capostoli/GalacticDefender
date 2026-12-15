@@ -1,0 +1,14 @@
+# Android build output
+www-assets/
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/.idea/
+*.iml
+
+# Local tooling
+.claude/
+node_modules/
+__pycache__/
+*.blend1
